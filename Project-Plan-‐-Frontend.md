@@ -1,7 +1,7 @@
 # 1. Pages & Layout
 ## 1.1 Global Layout
 
-    **Header:**
+**Header:**
     - Site Logo
     - Search Bar
     - User Profile Button
@@ -11,7 +11,7 @@
         - Watchlist
         - Reviews
 
-    **Footer:**
+**Footer:**
     - Larger site map
     - Copyright information
     - Description of our website
