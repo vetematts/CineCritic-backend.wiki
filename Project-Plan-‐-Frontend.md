@@ -68,36 +68,36 @@ Description: Display user information. If you are the matching user and logged i
 Route: "/watchlist/:user_id"
 Description: Display a user's watchlist. If you are the matching user and logged in you can display and edit the watchlist.
 
-## Data Models (Frontend View)
+# 2. Frontend Architecture
+## 2.1 Routes and layout
+Host front end web server on Render.
+Use Node.js, React to develop the front-end web application.
+Compatible with Mobile and PC devices
+
+## 2.2 Data Models (Frontend View)
 User
 Movies
 Crew
 Watchlist
 
-## Permissions and Rules
+## 2.3 Permissions and Rules
 - User
 - Admin
 
-## API Contract (Request and Response body format)
+## 2.4 API Contract (Request and Response body format)
 Auth Routes
 User Routes
 Movie Routes
 Watchlist Routes
 
-## Frontend Architecture
-### Routes and layout
-Host front end web server on Render.
-Use Node.js, React to develop the front-end web application.
-Compatible with Mobile and PC devices
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-
-## Code Style Guide
+## 2.5 Code Style Guide
 
 This project follows the Google JavaScript Style Guide: https://google.github.io/styleguide/jsguide.html
 
 Style is enforced with ESLint (eslint-config-google) and formatting is handled by Prettier. ESLint is configured to defer formatting rules to Prettier to avoid conflicts.
 
 For our API documentation we will use Swagger: https://swagger.io/docs/
+
+### 2.5.1 Expanding the ESLint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
