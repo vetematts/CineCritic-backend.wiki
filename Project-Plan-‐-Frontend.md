@@ -1,5 +1,6 @@
 # 1. Pages & Layout
 ## 1.1 Global Layout
+
     **Header:**
     - Site Logo
     - Search Bar
