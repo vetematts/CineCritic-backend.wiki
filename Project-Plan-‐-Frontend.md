@@ -2,20 +2,20 @@
 ## 1.1 Global Layout
 
 **Header:**
-    - Site Logo
-    - Search Bar
-    - User Profile Button
-    - Four additional buttons:
-        - Advanced Search
-        - Films
-        - Watchlist
-        - Reviews
+- Site Logo
+- Search Bar
+- User Profile Button
+- Four additional buttons:
+    - Advanced Search
+    - Films
+    - Watchlist
+    - Reviews
 
 **Footer:**
-    - Larger site map
-    - Copyright information
-    - Description of our website
-    - License / Legal Information
+- Larger site map
+- Copyright information
+- Description of our website
+- License / Legal Information
 
 ## 1.2 Home Page
 Route: "/"
