@@ -2,7 +2,7 @@
 
 ## 1.1 Users
 |name|type|description|
-|----|-----------|
+|----|----|-----------|
 |user_id|Primary Key|primary identifier for the user table|
 |username|String|User's login name|
 |email|email|Unique email to create a user's account|
@@ -11,7 +11,7 @@
 
 ## 1.2 Films
 |name|type|description|
-|----|-----------|
+|----|----|-----------|
 |film_id|Primary Key|primary identifier for the films table|
 |title|String|Name of the film|
 |release_year|Date|Year-Month-Day format release of the movie.|
