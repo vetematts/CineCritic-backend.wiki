@@ -1,3 +1,4 @@
+Error: Can't seed my database
 Error Message: 
 
 `Seed failed Error: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string`
